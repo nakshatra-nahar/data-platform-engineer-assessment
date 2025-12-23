@@ -1,0 +1,4 @@
+{"event_id": "e1", "customer_id": 101, "ts": "2025-09-10T09:00:00Z", "event_type": "pageview", "metadata_json": {"path": "/home"}}
+{"event_id": "e2", "customer_id": 101, "ts": "2025-09-11T10:00:00Z", "event_type": "add_to_cart", "metadata_json": {"sku": "C-100"}}
+{"event_id": "e3", "customer_id": 102, "ts": "2025-09-10T09:10:00Z", "event_type": "pageview", "metadata_json": {"path": "/product/B-001"}}
+{"event_id": "e4", "customer_id": 104, "ts": "2025-09-12T08:40:00Z", "event_type": "checkout", "metadata_json": {"order_id": 5}}

@@ -1,0 +1,6 @@
+customer_id,day,country,segment,revenue,order_count,event_count
+101,2025-09-10,US,premium,120.5,1,1
+101,2025-09-11,US,premium,35.0,1,1
+102,2025-09-10,IN,standard,55.0,1,1
+103,2025-09-11,MX,new,0.0,1,0
+104,2025-09-12,BR,premium,220.0,1,1
